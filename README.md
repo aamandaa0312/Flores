@@ -1,66 +1,30 @@
-🌙 Descrição
-Flores Brilhantes é uma animação artística criada inteiramente com CSS que mostra flores luminosas em um ambiente noturno. Este projeto demonstra técnicas avançadas de:
+# Flores Brilhantes - Animação CSS de Flores Noturnas
 
-✨ Efeitos de iluminação e brilho com CSS
+![Preview](preview.gif)
 
-🎨 Gradientes complexos e sobreposições
+Uma animação artística de flores luminosas em ambiente noturno, criada inteiramente com CSS.
 
-🌿 Animações fluidas de plantas e flores
+## ✨ Demonstração
 
-🌌 Fundo estelar com efeitos de profundidade
+[Clique aqui para ver ao vivo](https://seu-usuario.github.io/flores-brilhantes/)
 
-🚀 Recursos
-3 Flores Principais com animações independentes
+## 🚀 Recursos
 
-Sistema de Folhagem com dezenas de elementos animados
+- 🌸 3 flores principais com animações independentes
+- 🌿 Sistema complexo de folhagem animada
+- ✨ Efeitos de partículas luminosas
+- 🌱 Animação de crescimento sequencial
+- 📱 Design responsivo
 
-Efeitos de Luz que simulam partículas luminosas
+## 🛠️ Tecnologias
 
-Crescimento Progressivo das plantas (animação sequencial)
+- HTML
+- CSS (Keyframes, Variables, Filters)
+- JavaScript mínimo para inicialização
 
-Design Responsivo que se adapta a diferentes tamanhos de tela
+## 📦 Como Executar Localmente
 
-🛠️ Tecnologias
-HTML5 semântico
-
-CSS3 puro (sem JavaScript para as animações principais)
-
-Animações CSS com @keyframes
-
-Variáveis CSS para controle centralizado
-
-Efeitos de filtro e blend modes
-
-🌟 Destaques Técnicos
-css
-/* Exemplo de animação complexa */
-@keyframes blooming-leaf-right {
-  0% {
-    transform-origin: left;
-    transform: rotate(70deg) rotateY(30deg) scale(0);
-  }
-}
-
-/* Efeito de luz noturna */
-.flower__light {
-  background-color: #fffb00;
-  filter: blur(0.2vmin);
-  animation: light-ans 4s linear infinite backwards;
-}
-📥 Como Usar
-Clone o repositório:
-
-bash
+```bash
 git clone https://github.com/seu-usuario/flores-brilhantes.git
-Abra o arquivo Flores.html no navegador
-
-Aproveite o espetáculo visual!
-
-🎨 Personalização
-Você pode facilmente modificar as cores principais editando as variáveis CSS:
-
-css
-:root {
-  --dark-color: #000; /* Cor de fundo */
-  --fl-speed: 0.8s; /* Velocidade das animações */
-}
+cd flores-brilhantes
+# Abra o arquivo Flores.html no navegador
